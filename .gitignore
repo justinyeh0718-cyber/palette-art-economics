@@ -1,0 +1,11 @@
+input/
+results/
+*.zip
+*.pdf
+*.docx
+*.csv
+*.html
+.venv/
+__pycache__/
+.env
+.DS_Store
